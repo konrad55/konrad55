@@ -10,7 +10,7 @@ Hi, I’m **Konrad**, a Front-End Developer with a strong focus on building mode
 - ...continuously improving my skills ⚡  
 
 ## Core Skills  
-![My Skills](https://skillicons.dev/icons?i=ts,js,html,css,react,next,tailwind,redux,figma,git,vscode)  
+![My Skills](https://skillicons.dev/icons?i=ts,js,html,css,react,next,tailwind,redux,express,mongodb,figma,git,vscode)  
 
 - **Languages & Frameworks:** TypeScript, JavaScript (ES6+), React, Next.js  
 - **Backend:** Express.js, Node.js, MongoDB 
