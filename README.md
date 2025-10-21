@@ -22,5 +22,3 @@ Hi, I’m **Konrad**, a Front-End Developer with a strong focus on building mode
 - 📚 **Reader:** Passionate about books, especially fantasy literature  
 - 🎬 **Cinephile:** Always up for a good movie or series
 - 🎮 **Gamer:** Enjoy single-player games
-
----
